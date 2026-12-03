@@ -1,24 +1,41 @@
 # Flowspace
 
-A self-initiated SaaS product and interactive workspace concept. Flowspace explores a calmer, more intentional way to organise projects, priorities and team momentum.
+A self-initiated SaaS product concept: a calm project and team workspace, presented as a complete marketing site with a fully interactive demo workspace. Plain HTML, CSS and JavaScript — no framework, no build step.
 
 ## What is included
-- Responsive SaaS marketing homepage with product, workflow and pricing sections.
-- Product dashboard preview embedded in the landing page.
-- Interactive workspace overlay with overview, task list and project views.
-- Add tasks and projects; mark tasks complete during the current session.
-- Illustrative Personal, Studio and Collective plan comparison.
-- Mobile navigation and responsive layouts.
+
+**Marketing site**
+- Announcement bar, sticky header with mobile menu, hero with product preview
+- Design-principles band, problem/solution section, feature bento (8 capabilities)
+- Tabbed product tour (Board, List, Timeline, Reports), 4-step "how it works"
+- Solutions by team (5 tabs) and a template gallery (6 templates)
+- Integrations, trust and security, illustrative persona voices
+- Pricing with monthly/annual toggle, 4 currencies and a full feature comparison table
+- FAQ, journal (3 readable notes), newsletter form, closing CTA, full footer
+- Info dialogs: Privacy, Terms, Local storage, Accessibility, About, Careers, Contact, Help, Status, Changelog, Press
+- All imagery is inline SVG (icons, illustrated avatars, scenes) — no image files to host
+
+**Interactive workspace** (opens full-screen from any "Try the workspace" button)
+- Overview: metrics, today's focus, projects in motion, 7-day completion chart, activity feed
+- My tasks: filters, project/person/sort controls, search, quick add, edit and delete
+- Board: drag and drop, plus arrow buttons for keyboard and touch
+- Projects: create, edit, delete, derived progress, start from a template
+- Calendar: month view, click a day to add a task, mobile agenda list
+- Team: workload by person
+- Keyboard: `N` new task, `/` search, `Esc` close
 
 ## Run locally
-Open `index.html` in a modern browser. No package installation or build step is required. Google Fonts are loaded externally.
+Open `index.html` in a modern browser. Google Fonts (Fraunces, DM Sans) load from the network; the site falls back to system fonts offline.
 
 ## Demo boundaries
-Flowspace is a fictional product concept. The workspace is an in-browser interaction demo only. It has no user accounts, backend, cloud sync, real collaboration, notifications, billing, subscription checkout or persistent task/project database. Changes made in the interactive workspace exist only for the current page session. Pricing and plan details are illustrative and cannot be purchased.
+Flowspace is a fictional concept. There are no accounts, servers, payments, real integrations or real customers. Plans, prices, security statements and persona quotes are illustrative. Workspace changes are saved only in your browser's `localStorage` (key `flowspace.demo.v2`) and can be cleared with "Reset demo".
+
+## Accessibility
+Semantic landmarks, skip link, keyboard operation throughout, visible focus, reduced-motion support, live-region announcements for board moves and toasts, and a minimum 12px text size. No formal audit has been run.
 
 ## Files
-- `index.html` — marketing site and workspace preview
-- `styles.css` — responsive design system
-- `app.js` — workspace interactions and demo state
+- `index.html` — marketing site, SVG sprite and dialog shells
+- `styles.css` — design system, sections, mock UIs, workspace and responsive rules
+- `app.js` — site interactions and the workspace demo (state, views, forms, drag and drop)
 
 © 2026 Flowspace. Self-initiated concept.
